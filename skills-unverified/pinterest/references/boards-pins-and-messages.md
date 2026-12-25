@@ -2,7 +2,7 @@
 
 Checked on a Samsung Galaxy S24 with Android 17 and Pinterest 13.33.0. Match controls by label, not position.
 
-Create, edit or delete a board, create a pin or send a message only when the task asks for it.
+Ask the person before you create, edit or delete a board, create a pin or send a message, unless the task already asks for that exact action. Confirm the recipient before tapping Send.
 
 ## Create a board
 
@@ -30,7 +30,7 @@ Create (+), then Pin, opens Android's "Allow Pinterest to access photos and vide
 ## Inbox
 
 Open Inbox from the top right of Home. The list loads a moment after the screen; read it again if only the title shows.
-- Activity: suggestions such as "You may know <name>" with Follow. Do not tap Follow unless the task asks.
+- Activity: suggestions such as "You may know <name>" with Follow. Ask the person before tapping Follow.
 - Messages: conversations with the last message and its age, plus "Find people to message". "See all" opens every conversation.
 - Updates: Pinterest notifications with a thumbnail and age.
 

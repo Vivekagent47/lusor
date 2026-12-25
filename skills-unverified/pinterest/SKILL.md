@@ -39,7 +39,7 @@ Tap a pin to open it. Under the image:
 2. The comment screen shows existing comments or "No comments yet", a row of quick reply chips (emoji, "Love it!", "Mind. Blown."), and an "Add a comment" field with sticker, photo and "Post comment" buttons.
 3. Type in "Add a comment" and tap "Post comment". The comment appears at the top with "now", Reply, React and More options.
 4. To delete your own comment: tap its More options (three dots beside React), Delete, then Delete again on "Are you sure?". "No comments yet" returns if it was the only one.
-- Never tap a quick reply chip unless the task asks; treat it as posting.
+- A quick reply chip posts at once. Ask the person before tapping one, as for any comment.
 
 ## Save and remove
 - Tap Save to save a pin. On an account without boards it saves at once and the button changes to "Profile"; tapping that button opens Saved.
@@ -57,8 +57,9 @@ Tap a pin to open it. Under the image:
 - If the toast reads "Unable to send message because of recipient's message settings" or "Failed to share with 1 conversation", the pin was not sent. Report it; do not retry with another person.
 
 ## Do not act for the person
-- Never tap Send, share to another app, comment, react, follow, or create, edit or delete a pin or board unless the task asks for it.
-- Confirm the exact recipient name before tapping Send.
+- Ask the person before you send a message or pin, share to another app, post a comment, react, follow, save, or create, edit or delete a pin, comment or board, unless the task already asks for that exact action.
+- Confirm the exact recipient name with the person before tapping Send.
+- Never change app or phone permissions, and never pick a photo the person did not name.
 - Keep recent searches, contact names and the account name out of reports unless the task needs them.
 
 ## Signed out

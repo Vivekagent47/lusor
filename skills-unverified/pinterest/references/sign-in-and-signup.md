@@ -28,7 +28,7 @@ Continue opens a "Log in" sheet with:
 - "Forgotten your password?" and a red "Log in" button,
 - an X at the top left that closes the sheet.
 
-Type the password only if the task gives it, then tap Log in. Never tap "Log in without password" or "Forgotten your password?" unless the task asks, because both send an email to the account.
+Type the password only if the task gives it, then tap Log in. Ask the person before tapping "Log in without password" or "Forgotten your password?", because both send an email to the account.
 
 ## Log in with Google
 
@@ -52,4 +52,4 @@ Tree reads work again from here, so follow the main skill.
 
 ## Signing out
 
-Saved, then Settings (top right), then scroll to the Login section: "Add account", "Security" and "Log out". Tapping Log out returns to the start screen. Do this only when the task asks.
+Saved, then Settings (top right), then scroll to the Login section: "Add account", "Security" and "Log out". Tapping Log out returns to the start screen. Ask the person before logging out unless the task asks for it.
